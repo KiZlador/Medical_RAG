@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Models (binary files, too large for GitHub)
+models/
+*.gguf
+
+# Data
+data/**/*.pdf
+!data/sample_medical_docs/.gitkeep
+uploads/
+
+# Qdrant local storage
+qdrant_storage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+test_llama_cuda.py
+
+# Logs
+*.log
+logs/
