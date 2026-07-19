@@ -195,12 +195,3 @@ Medical_RAG/
 ```
 
 ---
-
-## 🔮 Future Improvements
-
-- [ ] **Automated Evaluation**: Integrate `RAGAS` or `DeepEval` to quantitatively measure Faithfulness, Answer Relevancy, and Context Precision.
-- [ ] **Observability**: Add `Langfuse` or `LangSmith` for tracing LLM calls, latency monitoring, and cost tracking.
-- [ ] **Dynamic Chunking**: Implement recursive character chunking with overlap tuned specifically for medical literature structures.
-- [ ] **Multi-modal RAG**: Extend `pdfplumber` pipeline to extract and embed medical diagrams/charts using a Vision-Language Model (VLM).
-
----
